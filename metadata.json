@@ -1,0 +1,6 @@
+{
+  "name": "مركز حسن للإلكترونيات",
+  "description": "نظام احترافي لإدارة وعرض منتجات مركز حسن للإلكترونيات مع ميزة مسح الباركود والبحث المتقدم ولوحة تحكم للمشرفين.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
